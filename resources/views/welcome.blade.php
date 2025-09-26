@@ -258,14 +258,14 @@
                 <div>
                     <h3 class="font-semibold mb-4">Kontak</h3>
                     <ul class="space-y-2 text-green-100">
-                        <li>📧 info@sportrent.com</li>
-                        <li>📱 +62 812-3456-7890</li>
-                        <li>📍 Jakarta, Indonesia</li>
+                        <li>📧 hazelrap@gmail.com</li>
+                        <li>📱 +62 877-4929-9542</li>
+                        <li>📍 Indonesia</li>
                     </ul>
                 </div>
             </div>
             <div class="border-t border-green-800 pt-8 text-center text-green-100">
-                <p>&copy; {{ date('Y') }} SportRent. Semua hak dilindungi undang-undang.</p>
+                <p>&copy; {{ date('Y') }} HAZEL</p>
             </div>
         </div>
     </footer>
